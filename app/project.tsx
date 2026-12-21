@@ -48,16 +48,24 @@ export default function Project() {
                         {tech}
                       </span>
                     ))}
-                    {project.tech.length > 3 && <span className="text-[10px] font-bold bg-background/90 text-text-primary px-2 py-1 rounded backdrop-blur-md border border-text-secondary/20 uppercase tracking-widest shadow-sm">+{project.tech.length - 3}</span>}
+                    {project.tech.length > 3 && (
+                      <span className="text-[10px] font-bold bg-background/90 text-text-primary px-2 py-1 rounded backdrop-blur-md border border-text-secondary/20 uppercase tracking-widest shadow-sm">
+                        +{project.tech.length - 3}
+                      </span>
+                    )}
                   </div>
                 </div>
 
                 <div className="p-6 md:p-8 flex flex-col flex-grow relative">
                   {/* Numbering */}
-                  <div className="absolute top-0 right-6 -translate-y-1/2 bg-background border border-text-secondary/20 px-3 py-1 rounded-full text-[10px] font-bold tracking-widest text-text-secondary shadow-sm">{String(project.index + 1).padStart(2, "0")}</div>
+                  <div className="absolute top-0 right-6 -translate-y-1/2 bg-background border border-text-secondary/20 px-3 py-1 rounded-full text-[10px] font-bold tracking-widest text-text-secondary shadow-sm">
+                    {String(project.index + 1).padStart(2, "0")}
+                  </div>
 
                   <div className="flex justify-between items-start mb-4">
-                    <h4 className="text-2xl font-black text-text-primary tracking-tight leading-tight group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-text-primary group-hover:to-text-secondary transition-all duration-500">{project.title}</h4>
+                    <h4 className="text-2xl font-black text-text-primary tracking-tight leading-tight group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-text-primary group-hover:to-text-secondary transition-all duration-500">
+                      {project.title}
+                    </h4>
                   </div>
 
                   <p className="text-sm text-text-secondary font-medium leading-relaxed mb-8 flex-grow line-clamp-3">{project.shortDescription}</p>
@@ -80,7 +88,7 @@ export default function Project() {
           ))}
         </div>
 
-        End to End Academic Assessment Pipeline & Executive Dashboard 
+        {/* Mobile View: Infinite Scroll */}
         <div className="lg:hidden w-full overflow-hidden relative py-4">
           <div className="flex w-max animate-infinite-scroll hover:[animation-play-state:paused]">
             <div className="flex gap-6 px-3">
@@ -97,16 +105,24 @@ export default function Project() {
                             {tech}
                           </span>
                         ))}
-                        {project.tech.length > 3 && <span className="text-[10px] font-bold bg-background/90 text-text-primary px-2 py-1 rounded backdrop-blur-md border border-text-secondary/20 uppercase tracking-widest shadow-sm">+{project.tech.length - 3}</span>}
+                        {project.tech.length > 3 && (
+                          <span className="text-[10px] font-bold bg-background/90 text-text-primary px-2 py-1 rounded backdrop-blur-md border border-text-secondary/20 uppercase tracking-widest shadow-sm">
+                            +{project.tech.length - 3}
+                          </span>
+                        )}
                       </div>
                     </div>
 
                     <div className="p-6 md:p-8 flex flex-col flex-grow relative">
                       {/* Numbering */}
-                      <div className="absolute top-0 right-6 -translate-y-1/2 bg-background border border-text-secondary/20 px-3 py-1 rounded-full text-[10px] font-bold tracking-widest text-text-secondary shadow-sm">{String(project.index + 1).padStart(2, "0")}</div>
+                      <div className="absolute top-0 right-6 -translate-y-1/2 bg-background border border-text-secondary/20 px-3 py-1 rounded-full text-[10px] font-bold tracking-widest text-text-secondary shadow-sm">
+                        {String(project.index + 1).padStart(2, "0")}
+                      </div>
 
                       <div className="flex justify-between items-start mb-4">
-                        <h4 className="text-2xl font-black text-text-primary tracking-tight leading-tight group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-text-primary group-hover:to-text-secondary transition-all duration-500">{project.title}</h4>
+                        <h4 className="text-2xl font-black text-text-primary tracking-tight leading-tight group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-text-primary group-hover:to-text-secondary transition-all duration-500">
+                          {project.title}
+                        </h4>
                       </div>
 
                       <p className="text-sm text-text-secondary font-medium leading-relaxed mb-8 flex-grow line-clamp-3">{project.shortDescription}</p>
@@ -143,16 +159,24 @@ export default function Project() {
                             {tech}
                           </span>
                         ))}
-                        {project.tech.length > 3 && <span className="text-[10px] font-bold bg-background/90 text-text-primary px-2 py-1 rounded backdrop-blur-md border border-text-secondary/20 uppercase tracking-widest shadow-sm">+{project.tech.length - 3}</span>}
+                        {project.tech.length > 3 && (
+                          <span className="text-[10px] font-bold bg-background/90 text-text-primary px-2 py-1 rounded backdrop-blur-md border border-text-secondary/20 uppercase tracking-widest shadow-sm">
+                            +{project.tech.length - 3}
+                          </span>
+                        )}
                       </div>
                     </div>
 
                     <div className="p-6 md:p-8 flex flex-col flex-grow relative">
                       {/* Numbering */}
-                      <div className="absolute top-0 right-6 -translate-y-1/2 bg-background border border-text-secondary/20 px-3 py-1 rounded-full text-[10px] font-bold tracking-widest text-text-secondary shadow-sm">{String(project.index + 1).padStart(2, "0")}</div>
+                      <div className="absolute top-0 right-6 -translate-y-1/2 bg-background border border-text-secondary/20 px-3 py-1 rounded-full text-[10px] font-bold tracking-widest text-text-secondary shadow-sm">
+                        {String(project.index + 1).padStart(2, "0")}
+                      </div>
 
                       <div className="flex justify-between items-start mb-4">
-                        <h4 className="text-2xl font-black text-text-primary tracking-tight leading-tight group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-text-primary group-hover:to-text-secondary transition-all duration-500">{project.title}</h4>
+                        <h4 className="text-2xl font-black text-text-primary tracking-tight leading-tight group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-text-primary group-hover:to-text-secondary transition-all duration-500">
+                          {project.title}
+                        </h4>
                       </div>
 
                       <p className="text-sm text-text-secondary font-medium leading-relaxed mb-8 flex-grow line-clamp-3">{project.shortDescription}</p>
@@ -289,7 +313,31 @@ const projectList = [
     ],
     liveDemoUrl: "https://canva.link/7tslgosphvpbd4n",
     githubUrl: "https://github.com/guslaaa",
-    isPrivateRepo: false
-  }, 
-
+    isPrivateRepo: false,
+  },
+  {
+    index: 1,
+    imagePath: "/images/rt02.jpg",
+    title: "Portal Warga RT 02 / RW 05",
+    shortDescription:
+      "Digital neighborhood information and administration system for RT 02 / RW 05 Bojongsalaman, Semarang. Built with Next.js (App Router), PostgreSQL, and Google Sheets sync for transparent cash/jimpitan tracking, citizen CRUD, Excel/CSV export, and multi-photo event galleries.",
+    createdAt: "2026-12-21",
+    features: [
+      "Dynamic Hero Slider & Multi-Photo Event Gallery",
+      "Google Sheets Sync for Cash & Jimpitan Transparency",
+      "Admin Panel: Citizen CRUD, Excel Import & PDF Letterhead",
+      "Outgoing Mail, Role Accounts & Dark/Light Mode",
+    ],
+    tech: [
+      "Next.js",
+      "React",
+      "Tailwind CSS",
+      "PostgreSQL",
+      "Google Sheets",
+      "Vercel",
+    ],
+    liveDemoUrl: "https://portal-warga-rt02-five.vercel.app/",
+    githubUrl: "https://portal-warga-rt02-five.vercel.app/",
+    isPrivateRepo: false,
+  },
 ]
