@@ -203,7 +203,7 @@ export default function Project() {
 
         <FadeUp>
           <div className="mt-16 flex justify-center w-full px-6">
-            <a href="https://github.com/guslaaa" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-3 px-8 py-4 bg-background border border-text-secondary/20 text-text-primary hover:border-text-primary hover:bg-text-primary hover:text-background rounded-xl font-bold tracking-widest text-sm uppercase transition-all duration-300 ease-out group hover:-translate-y-1.5 hover:scale-[1.02] shadow-sm hover:shadow-xl">
+            <a href="https://github.com/guslas" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-3 px-8 py-4 bg-background border border-text-secondary/20 text-text-primary hover:border-text-primary hover:bg-text-primary hover:text-background rounded-xl font-bold tracking-widest text-sm uppercase transition-all duration-300 ease-out group hover:-translate-y-1.5 hover:scale-[1.02] shadow-sm hover:shadow-xl">
               <span>View More Project</span>
               <svg className="w-5 h-5 transition-transform duration-300 group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
@@ -312,7 +312,7 @@ const projectList = [
       "Data Cleaning",
     ],
     liveDemoUrl: "https://canva.link/7tslgosphvpbd4n",
-    githubUrl: "https://github.com/guslaaa",
+    githubUrl: "https://github.com/guslas",
     isPrivateRepo: false,
   },
   {

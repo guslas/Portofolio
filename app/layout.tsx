@@ -11,7 +11,7 @@ const poppins = Poppins({
 })
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_BASE_URL || "https://guslaaa.github.io/Portofolio/"),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_BASE_URL || "https://guslas.github.io/Portofolio/"),
   title: {
     default: "Gusla | Portfolio",
     template: "%s | Gusla Portfolio",

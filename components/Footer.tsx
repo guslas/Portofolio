@@ -15,7 +15,7 @@ export default function Footer() {
           </p>
         </div>
         <div className="flex flex-wrap justify-center items-center gap-6">
-          <a href="https://github.com/guslaaa" target="_blank" rel="noopener noreferrer" className="text-text-secondary hover:text-text-primary transition-colors text-xs font-bold uppercase tracking-widest">
+          <a href="https://github.com/guslas" target="_blank" rel="noopener noreferrer" className="text-text-secondary hover:text-text-primary transition-colors text-xs font-bold uppercase tracking-widest">
             GitHub
           </a>
           <a href="https://www.linkedin.com/in/gusla-shidiq-3935a1314/" target="_blank" rel="noopener noreferrer" className="text-text-secondary hover:text-text-primary transition-colors text-xs font-bold uppercase tracking-widest">
