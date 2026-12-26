@@ -42,14 +42,14 @@ export default function About() {
               <div className="flex flex-col">
                 <Fade>
                   <h4 className="text-lg md:text-xl font-bold text-text-primary mb-4 flex items-center border-b border-text-secondary/20 pb-4">Who Am I</h4>
-                  <p className="text-base text-text-secondary leading-relaxed font-medium">I am a data professional with expertise in Data Science, holding a degree in Computer Science from Universitas Dian Nuswantoro. I specialize in Data Analyst, Databases, Excel, and Business Intelligence Tools, with a strong focus on implementing Data driven, Decision Making and analytical thinking to optimize business solutions.</p>
+                  <p className="text-base text-text-secondary leading-relaxed font-medium">I am a Computer Science graduate (Data Science specialization) from Universitas Dian Nuswantoro, working at the intersection of fullstack web development and data analytics. I build functional web applications and manage clean databases,turning raw data into organized systems, interactive Looker Studio dashboards, and clear reports that support data driven decisions.</p>
                 </Fade>
               </div>
               
               <div className="flex flex-col">
                 <Fade>
                   <h4 className="text-lg md:text-xl font-bold text-text-primary mb-4 flex items-center border-b border-text-secondary/20 pb-4">My Approach</h4>
-                  <p className="text-base text-text-secondary leading-relaxed font-medium">I am committed to delivering efficient, maintainable, and scalable data and software solutions through best engineering and data management practices.</p>
+                  <p className="text-base text-text-secondary leading-relaxed font-medium">I build maintainable web applications and analytics-ready databases from the ground up. By focusing on clean data preparation, structured schemas, and clear visual reporting using tools like Looker Studio, I turn complex data into accessible insights that support real business decisions. My goal is to deliver maintainable systems and accurate reports that anyone on the team can easily understand.</p>
                 </Fade>
               </div>
             </div>

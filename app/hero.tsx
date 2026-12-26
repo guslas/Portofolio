@@ -9,7 +9,7 @@ export default function Hero() {
   const [subIndex, setSubIndex] = useState(0)
   const [deleting, setDeleting] = useState(false)
 
-  const texts = useMemo(() => ["Data Analyst", "Backend Developer", "Fullstack Developer"], [])
+  const texts = useMemo(() => ["Data Analyst", "Fullstack Developer"], [])
 
   const handleScroll = (id: string) => {
     const section = document.getElementById(id)
@@ -63,7 +63,7 @@ export default function Hero() {
             </div>
 
             <div className="max-w-xl mt-4">
-              <p className="text-text-secondary text-base md:text-lg leading-relaxed font-medium">Halo! Saya suka ngoding dan bereksperimen dengan ide-ide baru, apalagi fokus saya adalah di dunia data dimana saya menyukai pengambilan keputusan berbasis data.</p>
+              <p className="text-text-secondary text-base md:text-lg leading-relaxed font-medium">Fullstack development and data analytics are two disciplines, one builder. I ship web apps and clear reporting.</p>
             </div>
 
             <div className="flex flex-col sm:flex-row gap-4 mt-8">
@@ -156,7 +156,7 @@ const quickStatsList = [
     ),
   },
   {
-    message: "Phyton",
+    message: "Python • Web Dev",
     icon: (
       <svg className="w-5 md:w-6 text-text-background" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
         <path stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="m8 8-4 4 4 4m8 0 4-4-4-4m-2-3-4 14" />
@@ -164,7 +164,7 @@ const quickStatsList = [
     ),
   },
   {
-    message: "Data Analyst",
+    message: "Data Analyst & Fullstack Dev",
     icon: (
       <svg className="w-5 md:w-6 text-text-background" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
         <path stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M5 12V7a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v5M5 12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2M5 12h14m-7 4v3m-4 0h8" />

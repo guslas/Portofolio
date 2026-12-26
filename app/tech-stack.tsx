@@ -74,8 +74,8 @@ const techCategories = [
     ],
   },
   {
-    title: "Databases & ORM",
-    description: "Database management systems and Object-Relational Mappers.",
+    title: "Databases",
+    description: "Relational and non-relational database management systems.",
     technologies: [
       { name: "MySQL", svg: "./icons/mysql.svg" },
       { name: "PostgreSQL", svg: "./icons/postgresql.svg" },
@@ -84,11 +84,23 @@ const techCategories = [
     ],
   },
   {
+    title: "Data Analytics & BI",
+    description: "Tools for data cleaning, analysis, and clear visual reporting.",
+    technologies: [
+      { name: "Looker Studio", svg: "./icons/looker.svg" },
+      { name: "Python", svg: "./icons/python.svg" },
+      { name: "Google Sheets", svg: "./icons/googlesheets.svg" },
+      { name: "Microsoft Excel", svg: "./icons/excel.svg" },
+      //{ name: "IBM SPSS", svg: "./icons/spss.svg" },
+    ],
+  },
+  {
     title: "Tools & Infrastructure",
     description: "Development tools, version control, and deployment.",
     technologies: [
       { name: "Git", svg: "./icons/git.svg" },
-      { name: "GitHub", svg: "./icons/github.svg" },
+      { name: "GitHub", svg: "./icons/github.svg", invert: true },
+      { name: "Vercel", svg: "./icons/vercel.svg", invert: true },
       //{ name: "Docker", svg: "./icons/docker.svg" },
       //{ name: "Linux", svg: "./icons/linux.svg" },
       //{ name: "Nginx", svg: "./icons/nginx.svg" },
