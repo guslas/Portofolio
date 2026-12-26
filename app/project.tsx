@@ -232,6 +232,14 @@ export default function Project() {
 
                 {/* Modal Content */}
                 <div className="p-6 md:p-8 overflow-y-auto flex-grow custom-scrollbar">
+                  {/* Deskripsi Lengkap */}
+                  <div className="mb-8 pb-8 border-b border-text-secondary/10">
+                    <span className="text-xs font-bold tracking-widest text-text-secondary uppercase block mb-3">Overview</span>
+                    <p className="text-sm md:text-base text-text-primary/90 leading-relaxed font-medium">
+                      {activeProject.shortDescription}
+                    </p>
+                  </div>
+
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-8 mb-10 pb-8 border-b border-text-secondary/10">
                     <div>
                       <span className="text-xs font-bold tracking-widest text-text-secondary uppercase block mb-3">Created</span>
@@ -338,6 +346,31 @@ const projectList = [
     ],
     liveDemoUrl: "https://portal-warga-rt02-five.vercel.app/",
     githubUrl: "https://portal-warga-rt02-five.vercel.app/",
+    isPrivateRepo: false,
+  },
+  {
+    index: 2,
+    imagePath: "/images/jerinaja.png",
+    title: "JerinAja Studio",
+    shortDescription:
+      "Responsive studio landing page for academic mentoring, statistical data analysis (SPSS & Excel), Looker Studio dashboards, and web development services. Built with Next.js (App Router), Tailwind CSS, and GSAP ScrollTrigger animations.",
+    createdAt: "2026-12-26",
+    features: [
+      "Bento Hero with GSAP Scroll-Triggered Flood Transition",
+      "Interactive Service Accordion with Category Filters",
+      "Vertical Workflow Timeline & Scatter-to-Grid Portfolio",
+      "WhatsApp Brief Builder, FAQ & Dark/Light Mode",
+    ],
+    tech: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "GSAP",
+      "Vercel",
+    ],
+    liveDemoUrl: "https://jerinaja.vercel.app/",
+    githubUrl: "https://github.com/guslas/jerinaja",
     isPrivateRepo: false,
   },
 ]

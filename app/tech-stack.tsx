@@ -53,7 +53,8 @@ const techCategories = [
     title: "Frontend",
     description: "Frameworks and libraries for building interactive user interfaces.",
     technologies: [
-      //{ name: "React.js", svg: "./icons/react.svg" },
+      { name: "TypeScript", svg: "./icons/typescript.svg" },
+      { name: "React.js", svg: "./icons/react.svg" },
       { name: "Next.js", svg: "./icons/nextjs.svg" },
       { name: "Tailwind CSS", svg: "./icons/tailwindcss.svg" },
       { name: "HTML5", svg: "./icons/html.svg" },
@@ -77,7 +78,7 @@ const techCategories = [
     description: "Database management systems and Object-Relational Mappers.",
     technologies: [
       { name: "MySQL", svg: "./icons/mysql.svg" },
-      //{ name: "PostgreSQL", svg: "./icons/postgresql.svg" },
+      { name: "PostgreSQL", svg: "./icons/postgresql.svg" },
       { name: "MongoDB", svg: "./icons/mongodb.svg" },
       //{ name: "Prisma ORM", svg: "./icons/prisma.svg" },
     ],
