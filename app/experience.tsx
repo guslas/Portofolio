@@ -17,32 +17,45 @@ const experiences: ExperienceItem[] = [
     id: 1,
     company: "PT EduFirst Solusindo",
     role: "Data Analyst and Project Management",
-    date: "Jan 2026 - present",
-    description: "Executed end-to-end data cleansing and transformation for over 30.000 student scores to ensure structural integrity, while building automated data pipelines from Google Sheets to Looker Studio for interactive executive dashboard. Beyond, data analytics, led website content optimization, managed stackholder coordinator projects, and produced graphic design assets to support corporate branding and operations",
-    skills: ["Phyton", "Pandas", "Looker Studio", "Marketing Strategy","Proposal Editing", "Web Maintenance"],
+    date: "Jan 2026 - Present",
+    description:
+      "Executed end-to-end data cleansing and transformation for over 24,000+ student TOEFL scores to ensure structural integrity, while building automated data pipelines from Google Sheets to Looker Studio for interactive executive dashboards. Beyond data analytics, led website content optimization, managed stakeholder coordination for CSR projects, and produced graphic design assets to support corporate branding and operations.",
+    skills: ["Python", "Pandas", "Looker Studio", "Marketing Strategy", "Proposal Editing", "Web Maintenance"],
   },
   {
     id: 2,
-    company: "Freelance",
-    role: "Research & Writing Spesialist",
-    date: "2022 - present",
-    description: "Conducting end-to-end quantitative and qualiative research, data analysis, data entry, and structured academic writing for diverse client projects under tight deadlines",
-    skills: ["Academic Research", "Data Analysis", "SPSS", "Tecnical Writing", "Data Visualization", "Ms Excel"],
+    company: "Badan Pendapatan Daerah Kota Semarang",
+    role: "Data Verification & Operations Staff",
+    date: "Jan 2022 - Dec 2025",
+    description:
+      "Verified, audited, and updated critical regional databases concerning Land and Building Tax (PBB) and Motor Vehicle Tax in Semarang to maintain high-level data accuracy. Managed large volumes of taxpayer data, ensuring compliance with data governance standards while minimizing data entry anomalies, and executed departmental public socialization programs to optimize data reporting and community engagement.",
+    skills: ["Data Verification", "Database Auditing", "Data Governance", "Data Management", "Public Socialization", "Ms. Excel"],
   },
   {
     id: 3,
-    company: "Omega Satu Atapp",
-    role: "Data Entry",
-    date: "Jan 2023 - Jun 2023",
-    description: "Managed and executed end-to-end client data entry pipelines, ensuring 100% data input accuracy and structural consistency while strictly adhering to verification guidelines and project deadlines.",
-    skills: ["Data Entry", "Data Verification","Data Management", "Quality Assurance", "Ms. Excel", "Google Sheets"],
+    company: "Freelance",
+    role: "Research & Writing Specialist",
+    date: "2022 - Present",
+    description:
+      "Conducting end-to-end quantitative and qualitative research, data analysis, data entry, and structured academic writing for diverse client projects under tight deadlines.",
+    skills: ["Academic Research", "Data Analysis", "SPSS", "Technical Writing", "Data Visualization", "Ms. Excel"],
   },
   {
     id: 4,
-    company: "Intern",
-    role: "Kepolisian Daerah Jawa Tengah",
-    date: "Jan 202  - March 2020",
-    description: "Developed and deployed a web-based Mail Management Application for the Central Java Regional Police utilizing the Laravel framework and MySQL database architecture to streamline internal document tracking and administrative workflows.",
+    company: "Omega Satu Atap",
+    role: "PIC Data Entry Freelance",
+    date: "Jan 2023 - Jun 2023",
+    description:
+      "Managed and executed end-to-end client data entry pipelines, ensuring 100% data input accuracy and structural consistency while strictly adhering to verification guidelines and project deadlines.",
+    skills: ["Data Entry", "Data Verification", "Data Management", "Quality Assurance", "Ms. Excel", "Google Sheets"],
+  },
+  {
+    id: 5,
+    company: "Kepolisian Daerah Jawa Tengah",
+    role: "IT Infrastructure & Web Intern",
+    date: "Jan 2020 - Mar 2020",
+    description:
+      "Developed and deployed a web-based Mail Management Application for the Central Java Regional Police utilizing the Laravel framework and MySQL database architecture to streamline internal document tracking and administrative workflows.",
     skills: ["Laravel", "PHP", "MySQL", "Web Development"],
   },
 ]
@@ -50,13 +63,11 @@ const experiences: ExperienceItem[] = [
 export default function Experience() {
   const containerRef = useRef<HTMLDivElement>(null)
 
-  // Track scroll position of the entire section
   const { scrollYProgress } = useScroll({
     target: containerRef,
     offset: ["start center", "end center"],
   })
 
-  // Add a slight spring physics to the line growth for smoothness
   const scaleY = useSpring(scrollYProgress, {
     stiffness: 100,
     damping: 30,
@@ -64,7 +75,11 @@ export default function Experience() {
   })
 
   return (
-    <section id="experience" className="w-full max-w-7xl mx-auto py-24 md:py-32 cursor-default bg-background relative border-t border-text-secondary/10" ref={containerRef}>
+    <section
+      id="experience"
+      className="w-full max-w-7xl mx-auto py-24 md:py-32 cursor-default bg-background relative border-t border-text-secondary/10"
+      ref={containerRef}
+    >
       <FadeDown>
         <div className="max-w-7xl mx-auto px-6 md:px-12 mb-16 md:mb-24 w-full text-left">
           <h2 className="text-sm font-bold tracking-[0.2em] text-text-secondary uppercase mb-4">Career Path</h2>
@@ -75,8 +90,14 @@ export default function Experience() {
       <div className="max-w-7xl mx-auto px-6 md:px-12 relative group/list flex flex-col">
         {experiences.map((exp, index) => {
           return (
-            <motion.div key={exp.id} initial={{ opacity: 0, y: 40, filter: "blur(5px)" }} whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }} viewport={{ once: true, margin: "-100px" }} transition={{ duration: 0.8, delay: index * 0.1 }} className="group/item relative grid grid-cols-1 md:grid-cols-4 gap-4 md:gap-8 p-6 md:p-8 -mx-6 md:-mx-8 rounded-2xl transition-all duration-500 hover:!opacity-100 hover:!blur-none group-hover/list:opacity-40 group-hover/list:blur-[2px] hover:bg-text-secondary/5 hover:shadow-lg border border-transparent hover:border-text-secondary/10">
-              
+            <motion.div
+              key={exp.id}
+              initial={{ opacity: 0, y: 40, filter: "blur(5px)" }}
+              whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+              viewport={{ once: true, margin: "-100px" }}
+              transition={{ duration: 0.8, delay: index * 0.1 }}
+              className="group/item relative grid grid-cols-1 md:grid-cols-4 gap-4 md:gap-8 p-6 md:p-8 -mx-6 md:-mx-8 rounded-2xl transition-all duration-500 hover:!opacity-100 hover:!blur-none group-hover/list:opacity-40 group-hover/list:blur-[2px] hover:bg-text-secondary/5 hover:shadow-lg border border-transparent hover:border-text-secondary/10"
+            >
               {/* Left Column: Date */}
               <div className="md:col-span-1 pt-1 md:pt-2">
                 <span className="text-xs font-bold tracking-widest text-text-secondary uppercase">{exp.date}</span>
@@ -84,14 +105,19 @@ export default function Experience() {
 
               {/* Right Column: Details */}
               <div className="md:col-span-3 flex flex-col">
-                <h4 className="text-2xl font-bold text-text-primary tracking-tight mb-1 group-hover/item:text-text-primary transition-colors">{exp.role}</h4>
+                <h4 className="text-2xl font-bold text-text-primary tracking-tight mb-1 group-hover/item:text-text-primary transition-colors">
+                  {exp.role}
+                </h4>
                 <h5 className="text-sm font-bold text-text-secondary tracking-wide uppercase mb-6">{exp.company}</h5>
 
                 <p className="text-base text-text-secondary font-medium leading-relaxed mb-6">{exp.description}</p>
 
                 <div className="flex flex-wrap gap-2">
                   {exp.skills.map((skill, i) => (
-                    <span key={i} className="text-xs font-bold bg-background md:bg-thirdary text-text-primary px-3 py-1.5 rounded-lg border border-text-secondary/10 uppercase tracking-wider group-hover/item:bg-background transition-colors duration-300">
+                    <span
+                      key={i}
+                      className="text-xs font-bold bg-background md:bg-thirdary text-text-primary px-3 py-1.5 rounded-lg border border-text-secondary/10 uppercase tracking-wider group-hover/item:bg-background transition-colors duration-300"
+                    >
                       {skill}
                     </span>
                   ))}
